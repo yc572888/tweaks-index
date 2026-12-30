@@ -108,3 +108,36 @@
 
 ## 手表相关
 - [WatchFix](https://github.com/yc572888/WatchFix) — 修复 Apple Watch 连接/安装问题（上游 577fkj/WatchFix）
+
+## 我自己写的（非 fork）
+
+> 自己写的插件，不来自上游 fork。源码未托管在 GitHub。
+
+- 系统优化 — 系统功能合集
+- 解除温控 — 温控控制
+- 返回手势 — 双向返回手势合并
+- 侧边手势 — 侧边坞
+- 应用堆叠 — 主屏图标堆叠
+- TrollOpen 角落手势 — 角落手势分屏
+- SquidToTrollOpen — SquidGesture 在 TrollOpen 分屏打开
+- K2 URL 调用 — K2 手势 URL 调用
+- Siri Pro — Siri 增强
+- CGFlowVPN — 自动 VPN
+- appprotect-compat — AppProtect 圆角兼容补丁
+- WatchInstallFix — 手表应用安装修复
+- WatchCompatLite — 手表应用兼容
+- icon-maker — 图标生成工具
+- 京东净化 — 京东去广告净化
+- 今日头条净化 — 今日头条去广告净化
+- 小度净化 — 小度优化
+- 小猿搜题去广告 — 小猿搜题去广告
+- 一起作业去广告 — 一起作业去广告
+- 用药助手会员解锁 — 用药助手会员解锁
+- 汉王扫描王会员解锁 — 汉王扫描王会员解锁
+- 经纬度定位会员解锁 — 经纬度定位会员解锁
+- 美颜相机会员破解 — 美颜相机会员解锁
+- 养花助手会员解锁 — 养花助手会员解锁
+- Pick Me 会员解锁 — Pick Me 会员解锁
+- 小组件盒子会员解锁 — 小组件盒子会员解锁
+- AI楷PDF兼容 — AI 楷体 PDF 兼容适配
+- Ai楷体 — AI 楷体字体
